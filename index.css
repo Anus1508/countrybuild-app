@@ -1,0 +1,71 @@
+.countryapp{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+.countryinformation{
+    border:2px solid black;
+
+}
+.hidden{
+    display:none;
+}
+.hiddenn{
+    display:none;
+}
+.error{
+    background-color: red;
+    color:white;
+    padding:20px;
+    display:none;
+}
+.countryinformation img{
+    width:900px;
+}
+#map{
+    width: 900px;
+    height: 900px;
+}
+/*.countrysearch input{
+    display:block;
+    margin:20px;
+    width:900px;
+}
+.countrysearch button{
+    display:block;
+    width:900px;
+    text-align: center;
+}*/
+.countrysearch{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    width:900px;
+   
+    background-color: white;
+}
+.countrysearch input{
+    outline:none;
+    border:1px solid black;
+    text-align: center;
+    background-color:aliceblue;
+    width:900px;
+    margin-bottom:10px;
+    padding:10px;
+}
+.countrysearch button{
+    outline:none;
+    
+    text-align: center;
+    background-color:aliceblue;
+    border:1px solid black;
+    width:900px;
+    margin-bottom: 10px;
+    padding:10px;
+
+}
+.time-zone{
+    width:900px;
+}
